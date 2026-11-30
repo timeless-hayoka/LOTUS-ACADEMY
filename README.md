@@ -138,7 +138,7 @@ Pull requests that keep the app building, preserve beginner accessibility, and m
 
 ## License
 
-No license file is currently present. Rights remain with the repository owner. If you intend to use or contribute at scale, please open an issue to discuss licensing.
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
 
 ---
 
